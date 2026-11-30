@@ -16,7 +16,7 @@
  * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
  */
 
-import QtQuick 2.4
+import QtQuick 2.6
 import Sailfish.Silica 1.0
 import Sailfish.Office 1.0
 
@@ -24,6 +24,7 @@ CoverBackground {
     id: root
 
     property alias preview: previewLoader.sourceComponent
+    property int iconSize: Math.round(Theme.iconSizeMedium * 0.8)
 
     CoverPlaceholder {
         //: Cover placeholder shown when there are no documents
@@ -33,12 +34,10 @@ CoverBackground {
         visible: previewLoader.status !== Loader.Ready && fileListView.count == 0
     }
 
-    property int iconSize: Math.round(Theme.iconSizeMedium * 0.8)
-
     ListView {
         id: fileListView
 
-        property int itemHeight: height/maxItemCount
+        property int itemHeight: height / maxItemCount
         property int maxItemCount: Math.round(height / (Math.max(fontMetrics.height, iconSize) + Theme.paddingSmall))
 
         clip: true

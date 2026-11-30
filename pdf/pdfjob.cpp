@@ -20,14 +20,14 @@
 
 #include <QtMath>
 #include <QUrlQuery>
-#include <poppler-qt5.h>
-
 #include <QStandardPaths>
 #include <QSqlDatabase>
 #include <QSqlQuery>
 #include <QSqlError>
 #include <QElapsedTimer>
 #include <QLoggingCategory>
+
+#include <poppler-qt5.h>
 
 Q_LOGGING_CATEGORY(renderTimes, "org.sailfishos.office.pdf.timing", QtWarningMsg)
 

@@ -19,6 +19,7 @@
 #include "pdflinkarea.h"
 #include "pdfcanvas.h"
 #include "pdfselection.h"
+
 #include <QUrlQuery>
 #include <QTimer>
 

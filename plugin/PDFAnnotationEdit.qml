@@ -23,7 +23,7 @@ import Sailfish.Office.PDF 1.0 as PDF
 Page {
     id: root
 
-    property variant annotation
+    property var annotation
 
     property bool _isText: annotation && (annotation.type == PDF.Annotation.Text
                                           || annotation.type == PDF.Annotation.Caret)

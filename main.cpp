@@ -81,7 +81,6 @@ QSharedPointer<QQuickView> createView(const QString &file)
 }
 }
 
-
 Q_DECL_EXPORT int main(int argc, char *argv[])
 {
     // TODO: start using Silica booster
