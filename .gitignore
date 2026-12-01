@@ -10,3 +10,5 @@ moc_*
 mocs_*
 *.moc
 CMakeFiles
+*.qm
+*.ts

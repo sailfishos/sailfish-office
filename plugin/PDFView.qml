@@ -1,6 +1,5 @@
 /*
  * Copyright (C) 2013-2014 Jolla Ltd.
- * Contact: Robin Burchell <robin.burchell@jolla.com>
  *
  * This program is free software; you can redistribute it and/or
  * modify it under the terms of the GNU General Public License
@@ -48,9 +47,9 @@ DocumentFlickable {
 
     signal clicked()
     signal linkClicked(string linkTarget, Item hook)
-    signal selectionClicked(variant selection, Item hook)
-    signal annotationClicked(variant annotation, Item hook)
-    signal annotationLongPress(variant annotation, Item hook)
+    signal selectionClicked(var selection, Item hook)
+    signal annotationClicked(var annotation, Item hook)
+    signal annotationLongPress(var annotation, Item hook)
     signal longPress(point pressAt, Item hook)
     signal pageSizesReady()
     signal updateSize(real newWidth, real newHeight)

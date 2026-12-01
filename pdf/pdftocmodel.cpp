@@ -19,6 +19,7 @@
 #include "pdftocmodel.h"
 
 #include <poppler-qt5.h>
+
 #include <QDebug>
 #include <QThread>
 

@@ -29,10 +29,8 @@ class FilterModel : public QSortFilterProxyModel
     Q_OBJECT
     Q_PROPERTY(DocumentListModel *sourceModel READ sourceModel WRITE setSourceModel NOTIFY sourceModelChanged)
     Q_PROPERTY(int sortParameter READ sortParameter WRITE setSortParameter NOTIFY sortParameterChanged)
+
 public:
-    FilterModel(QObject *parent = 0);
-    ~FilterModel();
-    
     enum SortParameter {
         None,
         Name,
@@ -41,6 +39,9 @@ public:
     };
 
     Q_ENUM(SortParameter)
+
+    FilterModel(QObject *parent = 0);
+    ~FilterModel();
 
 public:
     DocumentListModel* sourceModel() const;

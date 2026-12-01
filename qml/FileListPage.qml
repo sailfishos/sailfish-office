@@ -207,6 +207,7 @@ Page {
 
             Image {
                 id: icon
+
                 anchors {
                     left: parent.left
                     leftMargin: Theme.horizontalPageMargin

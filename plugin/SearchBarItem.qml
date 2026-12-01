@@ -126,7 +126,6 @@ Item {
             rightMargin: Theme.horizontalPageMargin
         }
 
-        focusOutBehavior: FocusBehavior.ClearPageFocus
         font {
             // visible label doesn't leave much room. match count might go away if heavy full-document search is replaced
             // with more incremental approach, so should be good for now
