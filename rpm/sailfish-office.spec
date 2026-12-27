@@ -1,5 +1,7 @@
+%undefine __cmake_in_source_build
+
 Name: sailfish-office
-Version: 1.5.20
+Version: 1.6.14
 Release: 1
 Summary: Sailfish office viewer
 License: GPLv2
