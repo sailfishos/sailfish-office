@@ -13,8 +13,8 @@ set(plugin_SRCS
 )
 
 add_library(sailfishofficeplugin MODULE ${plugin_SRCS})
-qt5_use_modules(sailfishofficeplugin Widgets Quick)
-target_link_libraries(sailfishofficeplugin stdc++ ${QT_LIBRARIES} ${SAILFISHSILICA_LIBRARIES} ${ICU_LIBRARIES})
+find_package(Qt5 COMPONENTS Widgets Quick REQUIRED)
+target_link_libraries(sailfishofficeplugin stdc++ Qt5::Widgets Qt5::Quick ${SAILFISHSILICA_LIBRARIES} ${ICU_LIBRARIES})
 
 install(TARGETS sailfishofficeplugin DESTINATION ${CMAKE_INSTALL_LIBDIR}/qt5/qml/Sailfish/Office)
 
