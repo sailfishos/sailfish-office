@@ -1,6 +1,6 @@
-project(sailfish-office)
-
 cmake_minimum_required(VERSION 3.10)
+
+project(sailfish-office)
 
 include(GNUInstallDirs)
 
@@ -63,8 +63,8 @@ set(sailfishoffice_TS_SRCS
 create_translation(engen_qm_file ${CMAKE_BINARY_DIR}/sailfish-office.ts ${sailfishoffice_TS_SRCS})
 
 add_executable(sailfish-office ${sailfishoffice_SRCS} ${engen_qm_file})
-qt5_use_modules(sailfish-office Widgets Quick DBus)
-target_link_libraries(sailfish-office stdc++ ${QT_LIBRARIES} ${BOOSTER_LIBRARY} ${QTSPARQL_LIBRARY})
+find_package(Qt5 COMPONENTS Widgets Quick DBus REQUIRED)
+target_link_libraries(sailfish-office stdc++ Qt5::Widgets Qt5::Quick Qt5::DBus ${BOOSTER_LIBRARY} ${QTSPARQL_LIBRARY})
 
 install(TARGETS sailfish-office DESTINATION ${CMAKE_INSTALL_PREFIX}/bin)
 install(FILES

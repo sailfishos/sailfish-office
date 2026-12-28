@@ -17,9 +17,8 @@ set(pdfplugin_SRCS
 )
 
 add_library(sailfishofficepdfplugin MODULE ${pdfplugin_SRCS})
-qt5_use_modules(sailfishofficepdfplugin Quick)
-qt5_use_modules(sailfishofficepdfplugin Sql)
-target_link_libraries(sailfishofficepdfplugin stdc++ ${QT_LIBRARIES} ${POPPLER_LIBRARY} ${POPPLER_QT5_LIBRARY})
+find_package(Qt5 COMPONENTS Quick Sql REQUIRED)
+target_link_libraries(sailfishofficepdfplugin stdc++ Qt5::Quick Qt5::Sql ${POPPLER_LIBRARY} ${POPPLER_QT5_LIBRARY})
 
 install(TARGETS sailfishofficepdfplugin DESTINATION ${CMAKE_INSTALL_LIBDIR}/qt5/qml/Sailfish/Office/PDF)
 install(FILES qmldir DESTINATION ${CMAKE_INSTALL_LIBDIR}/qt5/qml/Sailfish/Office/PDF)

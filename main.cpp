@@ -64,7 +64,11 @@ QSharedPointer<QQuickView> createView(const QString &file)
     qmlRegisterType<DocumentListModel>("Sailfish.Office.Files", 1, 0, "DocumentListModel");
     qmlRegisterType<TrackerDocumentProvider>("Sailfish.Office.Files", 1, 0, "TrackerDocumentProvider");
     qmlRegisterType<FilterModel>("Sailfish.Office.Files", 1, 0, "FilterModel");
+#if QT_VERSION >= QT_VERSION_CHECK(5, 15, 0)
+    qmlRegisterInterface<DocumentProvider>("DocumentProvider", 1);
+#else
     qmlRegisterInterface<DocumentProvider>("DocumentProvider");
+#endif
 
     QSharedPointer<QQuickView> view(MDeclarativeCache::qQuickView());
     view->setSource(QUrl::fromLocalFile(QML_INSTALL_DIR + file));
